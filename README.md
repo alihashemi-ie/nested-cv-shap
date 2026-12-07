@@ -1,6 +1,3 @@
-# nested-cv-shap
-Nested cross-validation and SHAP interpretation framework for binary prediction models on tabular data, in Python and R.
-
 # Nested CV + SHAP figures for binary classification
 
 ## Purpose and Research Context
