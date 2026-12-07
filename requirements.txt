@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.2
+joblib
+matplotlib
+shap         # needed by shap_figures.py (and RandomForest SHAP)
+xgboost      # optional: only for the XGBoost model
+openpyxl     # optional: only for .xlsx input
+pyyaml       # optional: only for YAML config files

@@ -1,0 +1,15 @@
+# Never commit data or row-level results
+data/
+*.csv
+*.xlsx
+*.xls
+output*/
+**/_local_only/
+*.npz
+# keep example configs
+!config.example.json
+!labels.example.json
+__pycache__/
+.Rhistory
+.RData
+.Rproj.user/

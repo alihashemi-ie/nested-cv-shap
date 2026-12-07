@@ -1,0 +1,32 @@
+{
+  "DATA_PATH": "data/my_data.csv",
+  "NA_STRINGS": [
+    "",
+    "NA",
+    "N/A"
+  ],
+  "TARGET": "outcome",
+  "POSITIVE_VALUES": [
+    "1"
+  ],
+  "PREDICTORS": null,
+  "BASELINE_FEATURE": "feature_a",
+  "RULE_FEATURE": "feature_a",
+  "RULE_CUTOFFS": [
+    4,
+    5
+  ],
+  "MODELS": [
+    "Baseline",
+    "ElasticNet",
+    "XGBoost",
+    "RandomForest"
+  ],
+  "OUTER_K": 5,
+  "OUTER_REPEATS": 20,
+  "INNER_K": 5,
+  "THRESHOLD_RULE": "sensitivity",
+  "TARGET_SENS": 0.9,
+  "OUT_DIR": "output",
+  "SEED": 123
+}
